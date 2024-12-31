@@ -1,0 +1,20 @@
+[
+    {
+        "Name": "tar",
+        "License": "Apache-2.0 License",
+        "License File": " LICENSE ",
+        "Version Number": "tar-2.3",
+        "Owner" : "xiafeng@huawei.com",
+        "Upstream URL": "https://github.com/kamranzafar/jtar",
+        "Description": "tar is a simple Tar library, that provides an easy way to create and read tar files using IO streams. The API is very simple to use and similar to the java.util.zip package."
+    },
+    {
+        "Name": "jtar",
+        "License": "Apache-2.0 License",
+        "License File": " LICENSE ",
+        "Version Number": "2.0.1",
+        "Owner" : "openharmony-sig",
+        "Upstream URL": "https://gitee.com/openharmony-sig/jtar",
+        "Description": "tar provides APIs for packaging files and directories into a single archive file and extracting the contents from an archive file."
+    }
+]
