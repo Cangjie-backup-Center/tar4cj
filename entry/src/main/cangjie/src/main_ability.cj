@@ -20,8 +20,6 @@ class MainAbility <: Ability {
     public override func onCreate(want: Want, launchParam: LaunchParam): Unit {
         AppLog.info("MainAbility OnCreated.${want.abilityName}")
         globalAbilityContext = Option<AbilityContext>.Some(this.context)
-
-        Hilog.info(0, "jtar4cj-lyq", "this.context.filesDir=${this.context.filesDir}")
         match (launchParam.launchReason) {
             case LaunchReason.START_ABILITY => AppLog.info("START_ABILITY")
             case _ => ()
