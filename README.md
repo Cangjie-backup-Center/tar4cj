@@ -1,5 +1,5 @@
 <div align="center">
-<h1>Jtar4cj</h1>
+<h1>tar4cj</h1>
 </div>
 
 <p align="center">
@@ -12,7 +12,7 @@
 
 ## 介绍
 
-jtar4cj 支持tar打包和tar解包功能。
+tar4cj 支持tar打包和tar解包功能。
 
 ### 效果展示
 ![效果展示](./doc/gif/sample.gif)

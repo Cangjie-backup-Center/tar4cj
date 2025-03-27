@@ -12,7 +12,7 @@ import ohos.hilog.*
 import ohos.resource_manager.*
 import ohos.prompt_action.*
 import ohos.file_fs.*
-import jtar4cj.Tar
+import tar4cj.Tar
 
 let tarTestDir: String = "tartestdir"
 var filePath = ""

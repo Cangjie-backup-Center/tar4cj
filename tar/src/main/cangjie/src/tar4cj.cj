@@ -1,7 +1,7 @@
 /*
  * @Copyright (c) Huawei Technologies Co., Ltd. 2024-2024. All rights reserved.
  */
-package jtar4cj
+package tar4cj
 
 import std.fs.File
 import std.fs.Directory
