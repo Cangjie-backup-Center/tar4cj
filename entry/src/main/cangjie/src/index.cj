@@ -14,6 +14,9 @@ import ohos.prompt_action.*
 import ohos.file_fs.*
 import tar4cj.Tar
 
+
+let tarTestDir123123: String = "tartestdir123123"
+
 let tarTestDir: String = "tartestdir"
 var filePath = ""
 var tarFilePath = ""
